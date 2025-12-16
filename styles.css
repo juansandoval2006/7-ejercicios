@@ -1,0 +1,133 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+/* EJERCICIO 1 */
+.menu-horizontal{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#f4f4f4;
+}
+.menu-horizontal ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+.menu-horizontal a{
+    text-decoration:none;
+    color:#000;
+}
+.logo{
+    width:120px;
+}
+.idiomas{
+    display:flex;
+    gap:15px;
+}
+
+/* EJERCICIO 2 */
+.menu-vertical{
+    width:200px;
+    display:flex;
+    flex-direction:column;
+    background:#333;
+}
+.menu-vertical a{
+    padding:15px;
+    color:white;
+    text-decoration:none;
+    border-bottom:1px solid #555;
+}
+
+/* EJERCICIO 3 */
+.centrado{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:300px;  
+}
+.caja-centrada{
+    width:200px;
+    height:200px;
+    background:#93d9e9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* EJERCICIO 4 */
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:20px;
+}
+.galeria img{
+    width:200px;
+}
+
+/* EJERCICIO 5 */
+.tres-columnas{
+    display:flex;
+    height:50vh;
+}
+.col{
+    flex:1;
+    background:#ccc;
+}
+.grande{
+    flex:2;
+    background:#999;
+}
+
+/* EJERCICIO 6 */
+.pricing-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    background:#93d9e9;
+    padding:40px;
+}
+.pricing{
+    width:250px;
+    min-height:480px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+.pricing h2{
+    background:salmon;
+    margin:0;
+    padding:20px;
+    text-align:center;
+    border-radius:10px 10px 0 0;
+}
+
+/* EJERCICIO 7 */
+.page{
+    max-width:1000px;
+    margin:auto;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+header, footer{
+    background:#333;
+    color:white;
+    padding:15px;
+}
+.main{
+    flex:1;
+    display:flex;
+}
+aside{
+    width:30%;
+    background:#ccc;
+}
+article{
+    width:70%;
+    background:#eee;
+}
